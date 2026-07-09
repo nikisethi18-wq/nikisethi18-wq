@@ -32,7 +32,7 @@
 ---
 
 ## 📫 Connect with Me
-- LinkedIn: 
+- LinkedIn: https://www.linkedin.com/in/navya-sethi-b5a6a837a?utm_source=share_via&utm_content=profile&utm_medium=member_android
 - Email: nikisethi18@gmail.com
 
 ---
